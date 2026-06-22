@@ -1,0 +1,5 @@
+my_data/*
+pgadmin_data/*
+
+**.env
+**redis_data/*
